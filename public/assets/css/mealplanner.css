@@ -1,0 +1,632 @@
+/* ==============================================
+   MEALPLANNER.CSS - Modern Green Design
+   ============================================== */
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    min-height: 100vh;
+}
+
+/* Main Wrapper */
+.main-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==============================================
+   HEADER STYLES
+   ============================================== */
+.header {
+    background: white;
+    padding: 20px 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #10b981;
+    letter-spacing: 1px;
+}
+
+.header-center {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 30px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    font-size: 15px;
+    background: #f7fafc;
+    color: #718096;
+    text-align: center;
+    font-weight: 600;
+}
+
+.search-box--disabled input {
+    cursor: not-allowed;
+}
+
+.header-right .back-dashboard {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+    display: inline-block;
+}
+
+.header-right .back-dashboard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.6);
+}
+
+/* ==============================================
+   MEAL PLANNER PAGE LAYOUT
+   ============================================== */
+.mp-page {
+    flex: 1;
+    padding: 30px 20px 0;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.mp-main {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+}
+
+.mp-main--form {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* ==============================================
+   TITLE STYLES
+   ============================================== */
+.mp-title {
+    font-size: 42px;
+    color: #2d3748;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.mp-title-center {
+    text-align: center;
+    font-size: 32px;
+    color: #2d3748;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* ==============================================
+   ALERT MESSAGES
+   ============================================== */
+.mp-alert {
+    border-radius: 15px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.mp-alert--success {
+    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    border: 2px solid #10b981;
+    color: #065f46;
+}
+
+.mp-alert--error {
+    background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    border: 2px solid #ef4444;
+    color: #991b1b;
+}
+
+.mp-alert--error p {
+    margin-bottom: 8px;
+}
+
+.mp-alert--error p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==============================================
+   TOP BAR (Button Add)
+   ============================================== */
+.mp-topbar {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.mp-btn-add {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 14px 35px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+    display: inline-block;
+}
+
+.mp-btn-add:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+}
+
+/* ==============================================
+   TABLE STYLES
+   ============================================== */
+.mp-table-wrapper {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 2px solid #e2e8f0;
+}
+
+.mp-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.mp-table thead {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+}
+
+.mp-table th {
+    padding: 18px 20px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.mp-table td {
+    padding: 18px 20px;
+    color: #2d3748;
+    font-size: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    background: white;
+}
+
+.mp-table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.mp-table tbody tr:hover {
+    background: #d1fae5 !important;
+}
+
+.mp-table tbody tr:hover td {
+    background: transparent;
+}
+
+.mp-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.mp-empty {
+    text-align: center;
+    padding: 40px 20px !important;
+    color: #718096;
+    font-style: italic;
+}
+
+/* ==============================================
+   ACTION BUTTONS IN TABLE
+   ============================================== */
+.mp-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.mp-pill {
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.mp-pill--green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    box-shadow: 0 3px 10px rgba(16, 185, 129, 0.3);
+}
+
+.mp-pill--green:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.5);
+}
+
+.mp-pill--red {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    box-shadow: 0 3px 10px rgba(239, 68, 68, 0.3);
+}
+
+.mp-pill--red:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(239, 68, 68, 0.5);
+}
+
+/* ==============================================
+   FORM STYLES
+   ============================================== */
+.mp-form {
+    max-width: 100%;
+}
+
+.mp-field {
+    margin-bottom: 25px;
+}
+
+.mp-field label {
+    display: block;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.mp-field input[type="text"],
+.mp-field input[type="time"],
+.mp-field select,
+.mp-field textarea {
+    width: 100%;
+    padding: 14px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #2d3748;
+    background: #f7fafc;
+    transition: all 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mp-field input:focus,
+.mp-field select:focus,
+.mp-field textarea:focus {
+    outline: none;
+    border-color: #10b981;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.mp-field select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23718096' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 45px;
+}
+
+.mp-field textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.6;
+}
+
+/* ==============================================
+   FORM ACTION BUTTONS
+   ============================================== */
+.mp-actions-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.mp-btn-save {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.mp-btn-save:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+}
+
+/* ==============================================
+   DECORATIVE WAVE (HIDDEN)
+   ============================================== */
+.mp-wave {
+    display: none;
+}
+
+/* BACKDROP MODAL (layer gelap + blur) */
+.account-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    display: none;              /* default tersembunyi */
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+}
+
+.account-modal-backdrop.show {
+    display: flex;
+}
+
+/* KARTU MODAL */
+.account-modal {
+    background: #ffffff;
+    padding: 32px 40px;
+    border-radius: 24px;
+    max-width: 420px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border: 3px solid #ff6b6b;
+}
+
+.account-modal h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+
+.account-modal p {
+    margin: 0 0 24px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* TOMBOL DALAM MODAL */
+.account-modal-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.account-modal-btn {
+    padding: 10px 28px;
+    border-radius: 999px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.account-modal-btn--danger {
+    background: #ff4b4b;
+    color: #fff;
+}
+
+.account-modal-btn--danger:hover {
+    background: #e03a3a;
+}
+
+.account-modal-btn--secondary {
+    background: #e5e6eb;
+    color: #444;
+}
+
+.account-modal-btn--secondary:hover {
+    background: #d4d5da;
+}
+
+/* BACKDROP MODAL (layer gelap + blur) */
+.account-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    display: none;              /* default tersembunyi */
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(4px);
+    z-index: 9999;
+}
+
+.account-modal-backdrop.show {
+    display: flex;
+}
+
+/* KARTU MODAL */
+.account-modal {
+    background: #ffffff;
+    padding: 32px 40px;
+    border-radius: 24px;
+    max-width: 420px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border: 3px solid #ff6b6b;
+}
+
+.account-modal h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+
+.account-modal p {
+    margin: 0 0 24px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* TOMBOL DALAM MODAL */
+.account-modal-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+.account-modal-btn {
+    padding: 10px 28px;
+    border-radius: 999px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.account-modal-btn--danger {
+    background: #ff4b4b;
+    color: #fff;
+}
+
+.account-modal-btn--danger:hover {
+    background: #e03a3a;
+}
+
+.account-modal-btn--secondary {
+    background: #e5e6eb;
+    color: #444;
+}
+
+.account-modal-btn--secondary:hover {
+    background: #d4d5da;
+}
+
+
+/* ==============================================
+   FOOTER
+   ============================================== */
+.footer {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    text-align: center;
+    color: #718096;
+    font-size: 14px;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ==============================================
+   RESPONSIVE DESIGN
+   ============================================== */
+@media (max-width: 1024px) {
+    .mp-table-wrapper {
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-center {
+        width: 100%;
+        margin: 0;
+    }
+
+    .mp-main {
+        padding: 25px;
+    }
+
+    .mp-title {
+        font-size: 32px;
+    }
+
+    .mp-title-center {
+        font-size: 26px;
+    }
+
+    .mp-table th,
+    .mp-table td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    .mp-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .mp-pill {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand {
+        font-size: 22px;
+    }
+
+    .mp-title {
+        font-size: 28px;
+    }
+
+    .mp-title-center {
+        font-size: 22px;
+    }
+
+    .mp-btn-add {
+        width: 100%;
+        text-align: center;
+    }
+
+    .mp-btn-save {
+        width: 100%;
+    }
+}

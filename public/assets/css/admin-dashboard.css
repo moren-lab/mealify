@@ -1,0 +1,424 @@
+/* ==============================================
+   ADMIN-DASHBOARD.CSS - Modern Green Design
+   ============================================== */
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ==============================================
+   ADMIN LAYOUT
+   ============================================== */
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
+
+/* ==============================================
+   SIDEBAR
+   ============================================== */
+.admin-sidebar {
+    width: 280px;
+    background: linear-gradient(180deg, #10b981 0%, #059669 100%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px;
+    box-shadow: 4px 0 20px rgba(16, 185, 129, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-logo-wrap {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 15px;
+    border: 3px solid white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sidebar-title {
+    flex: 1;
+}
+
+.sidebar-app-name {
+    margin: 0 0 5px 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.sidebar-role {
+    font-size: 13px;
+    opacity: 0.85;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 12px;
+    border-radius: 12px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+/* ==============================================
+   SIDEBAR NAVIGATION
+   ============================================== */
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    opacity: 0.85;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.sidebar-link:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(5px);
+}
+
+.sidebar-link .icon {
+    font-size: 22px;
+    width: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-link--active {
+    background: white;
+    color: #059669;
+    font-weight: 700;
+    opacity: 1;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+}
+
+.sidebar-link--active:hover {
+    transform: translateX(5px) scale(1.02);
+}
+
+/* ==============================================
+   MAIN CONTENT AREA
+   ============================================== */
+.admin-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-left: 280px;
+}
+
+/* ==============================================
+   HEADER / TOP BAR
+   ============================================== */
+.admin-header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.1);
+    border-bottom: 3px solid #10b981;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.admin-header-title {
+    margin: 0;
+    font-size: 28px;
+    color: #2d3748;
+    font-weight: 700;
+}
+
+.admin-header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.admin-user-name {
+    font-size: 15px;
+    color: #059669;
+    font-weight: 600;
+    padding: 8px 18px;
+    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    border-radius: 20px;
+    border: 2px solid #10b981;
+}
+
+.btn-logout {
+    padding: 10px 25px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+.btn-logout:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.5);
+}
+
+/* ==============================================
+   CONTENT AREA
+   ============================================== */
+.admin-content {
+    padding: 35px 40px 50px;
+    flex: 1;
+}
+
+/* ==============================================
+   SUMMARY CARDS
+   ============================================== */
+.summary-cards {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    flex: 1;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.15);
+    border: 3px solid #10b981;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.summary-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+    border-radius: 0 0 0 100%;
+    opacity: 0.5;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(16, 185, 129, 0.25);
+}
+
+.summary-card h3 {
+    margin: 0 0 15px;
+    font-size: 16px;
+    color: #059669;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 1;
+}
+
+.summary-value {
+    font-size: 42px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+/* ==============================================
+   CHART CARDS
+   ============================================== */
+.chart-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.15);
+    margin-bottom: 30px;
+    border: 3px solid #10b981;
+    min-height: 400px;
+}
+
+.chart-title {
+    margin: 0 0 25px;
+    font-size: 20px;
+    color: #059669;
+    font-weight: 700;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #d1fae5;
+}
+
+.chart-card canvas {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 320px;
+}
+
+.placeholder-text {
+    color: #718096;
+    font-size: 15px;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* ==============================================
+   RESPONSIVE DESIGN
+   ============================================== */
+@media (max-width: 1200px) {
+    .admin-sidebar {
+        width: 240px;
+    }
+
+    .admin-content {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 20px;
+    }
+
+    .admin-main {
+        margin-left: 0;
+    }
+
+    .sidebar-brand {
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        gap: 10px;
+        overflow-x: auto;
+    }
+
+    .sidebar-link {
+        white-space: nowrap;
+    }
+
+    .summary-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-header {
+        padding: 15px 20px;
+    }
+
+    .admin-header-title {
+        font-size: 22px;
+    }
+
+    .admin-header-right {
+        gap: 10px;
+    }
+
+    .admin-user-name {
+        display: none;
+    }
+
+    .admin-content {
+        padding: 20px;
+    }
+
+    .summary-card {
+        padding: 20px;
+    }
+
+    .summary-value {
+        font-size: 32px;
+    }
+
+    .chart-card {
+        padding: 20px;
+        min-height: 350px;
+    }
+
+    .chart-title {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-header-title {
+        font-size: 18px;
+    }
+
+    .btn-logout {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+
+    .summary-card h3 {
+        font-size: 14px;
+    }
+
+    .summary-value {
+        font-size: 28px;
+    }
+
+    .chart-card {
+        padding: 15px;
+        min-height: 300px;
+    }
+
+    .chart-title {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+}

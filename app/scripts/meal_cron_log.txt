@@ -1,0 +1,408 @@
+[2025-12-07 20:51:11] === Cron start ===
+[2025-12-07 20:51:11] Current PHP time: 2025-12-07 20:51:11
+[2025-12-07 20:51:11] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:51:11] === Cron end ===
+[2025-12-07 20:52:07] === Cron start ===
+[2025-12-07 20:52:07] Current PHP time: 2025-12-07 20:52:07
+[2025-12-07 20:52:07] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:52:07] === Cron end ===
+[2025-12-07 20:53:10] === Cron start ===
+[2025-12-07 20:53:10] Current PHP time: 2025-12-07 20:53:10
+[2025-12-07 20:53:10] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:53:10] === Cron end ===
+[2025-12-07 20:54:07] === Cron start ===
+[2025-12-07 20:54:07] Current PHP time: 2025-12-07 20:54:07
+[2025-12-07 20:54:07] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:54:07] === Cron end ===
+[2025-12-07 20:55:03] === Cron start ===
+[2025-12-07 20:55:03] Current PHP time: 2025-12-07 20:55:03
+[2025-12-07 20:55:03] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:55:03] === Cron end ===
+[2025-12-07 20:56:05] === Cron start ===
+[2025-12-07 20:56:06] Current PHP time: 2025-12-07 20:56:06
+[2025-12-07 20:56:17] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #8
+[2025-12-07 20:56:17] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 20:56:17] === Cron end ===
+[2025-12-07 20:57:02] === Cron start ===
+[2025-12-07 20:57:02] Current PHP time: 2025-12-07 20:57:02
+[2025-12-07 20:57:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:57:02] === Cron end ===
+[2025-12-07 20:58:02] === Cron start ===
+[2025-12-07 20:58:02] Current PHP time: 2025-12-07 20:58:02
+[2025-12-07 20:58:05] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #9
+[2025-12-07 20:58:05] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 20:58:05] === Cron end ===
+[2025-12-07 20:59:02] === Cron start ===
+[2025-12-07 20:59:02] Current PHP time: 2025-12-07 20:59:02
+[2025-12-07 20:59:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 20:59:02] === Cron end ===
+[2025-12-07 21:00:02] === Cron start ===
+[2025-12-07 21:00:02] Current PHP time: 2025-12-07 21:00:02
+[2025-12-07 21:00:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 21:00:02] === Cron end ===
+[2025-12-07 21:01:03] === Cron start ===
+[2025-12-07 21:01:03] Current PHP time: 2025-12-07 21:01:03
+[2025-12-07 21:01:06] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #10
+[2025-12-07 21:01:06] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 21:01:06] === Cron end ===
+[2025-12-07 21:02:02] === Cron start ===
+[2025-12-07 21:02:03] Current PHP time: 2025-12-07 21:02:03
+[2025-12-07 21:02:03] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 21:02:03] === Cron end ===
+[2025-12-07 22:59:58] === Cron start ===
+[2025-12-07 22:59:58] Current PHP time: 2025-12-07 22:59:58
+[2025-12-07 22:59:58] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 22:59:58] === Cron end ===
+[2025-12-07 23:00:02] === Cron start ===
+[2025-12-07 23:00:02] Current PHP time: 2025-12-07 23:00:02
+[2025-12-07 23:00:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 23:00:02] === Cron end ===
+[2025-12-07 23:01:05] === Cron start ===
+[2025-12-07 23:01:05] Current PHP time: 2025-12-07 23:01:05
+[2025-12-07 23:01:08] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #6
+[2025-12-07 23:01:11] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #11
+[2025-12-07 23:01:11] Cron selesai. Jumlah plan yang diproses: 2
+[2025-12-07 23:01:11] === Cron end ===
+[2025-12-07 23:02:06] === Cron start ===
+[2025-12-07 23:02:06] Current PHP time: 2025-12-07 23:02:06
+[2025-12-07 23:02:06] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 23:02:06] === Cron end ===
+[2025-12-07 23:03:18] === Cron start ===
+[2025-12-07 23:03:18] Current PHP time: 2025-12-07 23:03:18
+[2025-12-07 23:03:22] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #8
+[2025-12-07 23:03:22] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 23:03:22] === Cron end ===
+[2025-12-07 23:12:44] === Cron start ===
+[2025-12-07 23:12:44] Current PHP time: 2025-12-07 23:12:44
+[2025-12-07 23:12:47] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #12
+[2025-12-07 23:12:47] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 23:12:47] === Cron end ===
+[2025-12-07 23:13:02] === Cron start ===
+[2025-12-07 23:13:02] Current PHP time: 2025-12-07 23:13:02
+[2025-12-07 23:13:05] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #12
+[2025-12-07 23:13:05] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 23:13:05] === Cron end ===
+[2025-12-07 23:14:09] === Cron start ===
+[2025-12-07 23:14:09] Current PHP time: 2025-12-07 23:14:09
+[2025-12-07 23:14:09] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 23:14:09] === Cron end ===
+[2025-12-07 23:15:06] === Cron start ===
+[2025-12-07 23:15:06] Current PHP time: 2025-12-07 23:15:06
+[2025-12-07 23:15:06] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 23:15:06] === Cron end ===
+[2025-12-07 23:16:14] === Cron start ===
+[2025-12-07 23:16:14] Current PHP time: 2025-12-07 23:16:14
+[2025-12-07 23:16:23] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #13
+[2025-12-07 23:16:24] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-07 23:16:24] === Cron end ===
+[2025-12-07 23:16:47] === Cron start ===
+[2025-12-07 23:16:47] Current PHP time: 2025-12-07 23:16:47
+[2025-12-07 23:16:47] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-07 23:16:47] === Cron end ===
+[2025-12-08 15:05:19] === Cron start ===
+[2025-12-08 15:05:19] Current PHP time: 2025-12-08 15:05:19
+[2025-12-08 15:05:19] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:05:19] === Cron end ===
+[2025-12-08 15:06:02] === Cron start ===
+[2025-12-08 15:06:02] Current PHP time: 2025-12-08 15:06:02
+[2025-12-08 15:06:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:06:02] === Cron end ===
+[2025-12-08 15:07:02] === Cron start ===
+[2025-12-08 15:07:02] Current PHP time: 2025-12-08 15:07:02
+[2025-12-08 15:07:10] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #14
+[2025-12-08 15:07:10] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-08 15:07:10] === Cron end ===
+[2025-12-08 15:08:02] === Cron start ===
+[2025-12-08 15:08:02] Current PHP time: 2025-12-08 15:08:02
+[2025-12-08 15:08:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:08:02] === Cron end ===
+[2025-12-08 15:09:02] === Cron start ===
+[2025-12-08 15:09:02] Current PHP time: 2025-12-08 15:09:02
+[2025-12-08 15:09:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:09:02] === Cron end ===
+[2025-12-08 15:10:02] === Cron start ===
+[2025-12-08 15:10:02] Current PHP time: 2025-12-08 15:10:02
+[2025-12-08 15:10:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:10:02] === Cron end ===
+[2025-12-08 15:11:01] === Cron start ===
+[2025-12-08 15:11:01] Current PHP time: 2025-12-08 15:11:01
+[2025-12-08 15:11:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:11:01] === Cron end ===
+[2025-12-08 15:12:01] === Cron start ===
+[2025-12-08 15:12:01] Current PHP time: 2025-12-08 15:12:01
+[2025-12-08 15:12:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:12:01] === Cron end ===
+[2025-12-08 15:13:01] === Cron start ===
+[2025-12-08 15:13:01] Current PHP time: 2025-12-08 15:13:01
+[2025-12-08 15:13:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:13:01] === Cron end ===
+[2025-12-08 15:14:01] === Cron start ===
+[2025-12-08 15:14:01] Current PHP time: 2025-12-08 15:14:01
+[2025-12-08 15:14:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:14:01] === Cron end ===
+[2025-12-08 15:15:01] === Cron start ===
+[2025-12-08 15:15:01] Current PHP time: 2025-12-08 15:15:01
+[2025-12-08 15:15:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:15:01] === Cron end ===
+[2025-12-08 15:16:01] === Cron start ===
+[2025-12-08 15:16:01] Current PHP time: 2025-12-08 15:16:01
+[2025-12-08 15:16:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:16:01] === Cron end ===
+[2025-12-08 15:17:02] === Cron start ===
+[2025-12-08 15:17:02] Current PHP time: 2025-12-08 15:17:02
+[2025-12-08 15:17:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:17:02] === Cron end ===
+[2025-12-08 15:18:02] === Cron start ===
+[2025-12-08 15:18:02] Current PHP time: 2025-12-08 15:18:02
+[2025-12-08 15:18:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:18:02] === Cron end ===
+[2025-12-08 15:19:02] === Cron start ===
+[2025-12-08 15:19:02] Current PHP time: 2025-12-08 15:19:02
+[2025-12-08 15:19:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:19:02] === Cron end ===
+[2025-12-08 15:20:02] === Cron start ===
+[2025-12-08 15:20:02] Current PHP time: 2025-12-08 15:20:02
+[2025-12-08 15:20:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:20:02] === Cron end ===
+[2025-12-08 15:21:01] === Cron start ===
+[2025-12-08 15:21:01] Current PHP time: 2025-12-08 15:21:01
+[2025-12-08 15:21:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:21:01] === Cron end ===
+[2025-12-08 15:22:01] === Cron start ===
+[2025-12-08 15:22:01] Current PHP time: 2025-12-08 15:22:01
+[2025-12-08 15:22:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:22:01] === Cron end ===
+[2025-12-08 15:23:01] === Cron start ===
+[2025-12-08 15:23:01] Current PHP time: 2025-12-08 15:23:01
+[2025-12-08 15:23:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:23:01] === Cron end ===
+[2025-12-08 15:24:01] === Cron start ===
+[2025-12-08 15:24:01] Current PHP time: 2025-12-08 15:24:01
+[2025-12-08 15:24:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:24:01] === Cron end ===
+[2025-12-08 15:25:01] === Cron start ===
+[2025-12-08 15:25:01] Current PHP time: 2025-12-08 15:25:01
+[2025-12-08 15:25:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:25:01] === Cron end ===
+[2025-12-08 15:26:02] === Cron start ===
+[2025-12-08 15:26:02] Current PHP time: 2025-12-08 15:26:02
+[2025-12-08 15:26:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:26:02] === Cron end ===
+[2025-12-08 15:27:01] === Cron start ===
+[2025-12-08 15:27:01] Current PHP time: 2025-12-08 15:27:01
+[2025-12-08 15:27:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:27:01] === Cron end ===
+[2025-12-08 15:28:01] === Cron start ===
+[2025-12-08 15:28:01] Current PHP time: 2025-12-08 15:28:01
+[2025-12-08 15:28:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:28:01] === Cron end ===
+[2025-12-08 15:29:01] === Cron start ===
+[2025-12-08 15:29:01] Current PHP time: 2025-12-08 15:29:01
+[2025-12-08 15:29:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:29:01] === Cron end ===
+[2025-12-08 15:30:02] === Cron start ===
+[2025-12-08 15:30:02] Current PHP time: 2025-12-08 15:30:02
+[2025-12-08 15:30:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:30:02] === Cron end ===
+[2025-12-08 15:31:04] === Cron start ===
+[2025-12-08 15:31:04] Current PHP time: 2025-12-08 15:31:04
+[2025-12-08 15:31:04] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:31:04] === Cron end ===
+[2025-12-08 15:32:02] === Cron start ===
+[2025-12-08 15:32:02] Current PHP time: 2025-12-08 15:32:02
+[2025-12-08 15:32:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:32:02] === Cron end ===
+[2025-12-08 15:33:02] === Cron start ===
+[2025-12-08 15:33:03] Current PHP time: 2025-12-08 15:33:03
+[2025-12-08 15:33:03] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:33:03] === Cron end ===
+[2025-12-08 15:34:02] === Cron start ===
+[2025-12-08 15:34:02] Current PHP time: 2025-12-08 15:34:02
+[2025-12-08 15:34:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:34:02] === Cron end ===
+[2025-12-08 15:35:02] === Cron start ===
+[2025-12-08 15:35:02] Current PHP time: 2025-12-08 15:35:02
+[2025-12-08 15:35:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:35:02] === Cron end ===
+[2025-12-08 15:36:02] === Cron start ===
+[2025-12-08 15:36:02] Current PHP time: 2025-12-08 15:36:02
+[2025-12-08 15:36:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:36:02] === Cron end ===
+[2025-12-08 15:37:02] === Cron start ===
+[2025-12-08 15:37:02] Current PHP time: 2025-12-08 15:37:02
+[2025-12-08 15:37:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:37:02] === Cron end ===
+[2025-12-08 15:38:02] === Cron start ===
+[2025-12-08 15:38:02] Current PHP time: 2025-12-08 15:38:02
+[2025-12-08 15:38:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:38:02] === Cron end ===
+[2025-12-08 15:39:02] === Cron start ===
+[2025-12-08 15:39:02] Current PHP time: 2025-12-08 15:39:02
+[2025-12-08 15:39:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:39:02] === Cron end ===
+[2025-12-08 15:40:02] === Cron start ===
+[2025-12-08 15:40:02] Current PHP time: 2025-12-08 15:40:02
+[2025-12-08 15:40:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:40:02] === Cron end ===
+[2025-12-08 15:41:02] === Cron start ===
+[2025-12-08 15:41:02] Current PHP time: 2025-12-08 15:41:02
+[2025-12-08 15:41:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:41:02] === Cron end ===
+[2025-12-08 15:42:02] === Cron start ===
+[2025-12-08 15:42:02] Current PHP time: 2025-12-08 15:42:02
+[2025-12-08 15:42:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:42:02] === Cron end ===
+[2025-12-08 15:43:02] === Cron start ===
+[2025-12-08 15:43:02] Current PHP time: 2025-12-08 15:43:02
+[2025-12-08 15:43:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:43:02] === Cron end ===
+[2025-12-08 15:44:01] === Cron start ===
+[2025-12-08 15:44:01] Current PHP time: 2025-12-08 15:44:01
+[2025-12-08 15:44:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:44:01] === Cron end ===
+[2025-12-08 15:45:01] === Cron start ===
+[2025-12-08 15:45:01] Current PHP time: 2025-12-08 15:45:01
+[2025-12-08 15:45:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:45:01] === Cron end ===
+[2025-12-08 15:46:01] === Cron start ===
+[2025-12-08 15:46:01] Current PHP time: 2025-12-08 15:46:01
+[2025-12-08 15:46:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:46:01] === Cron end ===
+[2025-12-08 15:47:01] === Cron start ===
+[2025-12-08 15:47:01] Current PHP time: 2025-12-08 15:47:01
+[2025-12-08 15:47:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:47:01] === Cron end ===
+[2025-12-08 15:48:01] === Cron start ===
+[2025-12-08 15:48:01] Current PHP time: 2025-12-08 15:48:01
+[2025-12-08 15:48:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:48:01] === Cron end ===
+[2025-12-08 15:49:02] === Cron start ===
+[2025-12-08 15:49:02] Current PHP time: 2025-12-08 15:49:02
+[2025-12-08 15:49:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:49:02] === Cron end ===
+[2025-12-08 15:50:01] === Cron start ===
+[2025-12-08 15:50:01] Current PHP time: 2025-12-08 15:50:01
+[2025-12-08 15:50:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:50:01] === Cron end ===
+[2025-12-08 15:51:01] === Cron start ===
+[2025-12-08 15:51:01] Current PHP time: 2025-12-08 15:51:01
+[2025-12-08 15:51:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:51:01] === Cron end ===
+[2025-12-08 15:52:01] === Cron start ===
+[2025-12-08 15:52:01] Current PHP time: 2025-12-08 15:52:01
+[2025-12-08 15:52:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:52:01] === Cron end ===
+[2025-12-08 15:53:02] === Cron start ===
+[2025-12-08 15:53:02] Current PHP time: 2025-12-08 15:53:02
+[2025-12-08 15:53:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:53:02] === Cron end ===
+[2025-12-08 15:54:02] === Cron start ===
+[2025-12-08 15:54:02] Current PHP time: 2025-12-08 15:54:02
+[2025-12-08 15:54:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:54:02] === Cron end ===
+[2025-12-08 15:55:02] === Cron start ===
+[2025-12-08 15:55:02] Current PHP time: 2025-12-08 15:55:02
+[2025-12-08 15:55:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:55:02] === Cron end ===
+[2025-12-08 15:56:01] === Cron start ===
+[2025-12-08 15:56:01] Current PHP time: 2025-12-08 15:56:01
+[2025-12-08 15:56:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:56:01] === Cron end ===
+[2025-12-08 15:57:01] === Cron start ===
+[2025-12-08 15:57:01] Current PHP time: 2025-12-08 15:57:01
+[2025-12-08 15:57:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:57:01] === Cron end ===
+[2025-12-08 15:58:01] === Cron start ===
+[2025-12-08 15:58:01] Current PHP time: 2025-12-08 15:58:01
+[2025-12-08 15:58:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:58:01] === Cron end ===
+[2025-12-08 15:59:01] === Cron start ===
+[2025-12-08 15:59:01] Current PHP time: 2025-12-08 15:59:01
+[2025-12-08 15:59:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 15:59:01] === Cron end ===
+[2025-12-08 16:00:01] === Cron start ===
+[2025-12-08 16:00:01] Current PHP time: 2025-12-08 16:00:01
+[2025-12-08 16:00:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:00:01] === Cron end ===
+[2025-12-08 16:01:01] === Cron start ===
+[2025-12-08 16:01:01] Current PHP time: 2025-12-08 16:01:01
+[2025-12-08 16:01:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:01:01] === Cron end ===
+[2025-12-08 16:02:01] === Cron start ===
+[2025-12-08 16:02:01] Current PHP time: 2025-12-08 16:02:01
+[2025-12-08 16:02:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:02:01] === Cron end ===
+[2025-12-08 16:03:02] === Cron start ===
+[2025-12-08 16:03:02] Current PHP time: 2025-12-08 16:03:02
+[2025-12-08 16:03:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:03:02] === Cron end ===
+[2025-12-08 16:04:03] === Cron start ===
+[2025-12-08 16:04:03] Current PHP time: 2025-12-08 16:04:03
+[2025-12-08 16:04:03] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:04:03] === Cron end ===
+[2025-12-08 16:05:02] === Cron start ===
+[2025-12-08 16:05:02] Current PHP time: 2025-12-08 16:05:02
+[2025-12-08 16:05:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:05:02] === Cron end ===
+[2025-12-08 16:06:02] === Cron start ===
+[2025-12-08 16:06:02] Current PHP time: 2025-12-08 16:06:02
+[2025-12-08 16:06:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:06:02] === Cron end ===
+[2025-12-08 16:07:02] === Cron start ===
+[2025-12-08 16:07:02] Current PHP time: 2025-12-08 16:07:02
+[2025-12-08 16:07:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:07:02] === Cron end ===
+[2025-12-08 16:08:02] === Cron start ===
+[2025-12-08 16:08:02] Current PHP time: 2025-12-08 16:08:02
+[2025-12-08 16:08:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:08:02] === Cron end ===
+[2025-12-08 16:09:02] === Cron start ===
+[2025-12-08 16:09:02] Current PHP time: 2025-12-08 16:09:02
+[2025-12-08 16:09:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:09:02] === Cron end ===
+[2025-12-08 16:10:02] === Cron start ===
+[2025-12-08 16:10:02] Current PHP time: 2025-12-08 16:10:02
+[2025-12-08 16:10:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:10:02] === Cron end ===
+[2025-12-08 16:11:02] === Cron start ===
+[2025-12-08 16:11:02] Current PHP time: 2025-12-08 16:11:02
+[2025-12-08 16:11:02] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-08 16:11:02] === Cron end ===
+[2025-12-08 21:15:46] === Cron start ===
+[2025-12-08 21:15:46] Current PHP time: 2025-12-08 21:15:46
+[2025-12-08 21:15:50] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #3
+[2025-12-08 21:15:50] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-08 21:15:50] === Cron end ===
+[2025-12-08 21:16:02] === Cron start ===
+[2025-12-08 21:16:02] Current PHP time: 2025-12-08 21:16:02
+[2025-12-08 21:16:05] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #3
+[2025-12-08 21:16:05] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-08 21:16:05] === Cron end ===
+[2025-12-09 12:14:17] === Cron start ===
+[2025-12-09 12:14:17] Current PHP time: 2025-12-09 12:14:17
+[2025-12-09 12:14:17] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-09 12:14:17] === Cron end ===
+[2025-12-09 12:15:01] === Cron start ===
+[2025-12-09 12:15:01] Current PHP time: 2025-12-09 12:15:01
+[2025-12-09 12:15:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-09 12:15:01] === Cron end ===
+[2025-12-09 12:16:01] === Cron start ===
+[2025-12-09 12:16:01] Current PHP time: 2025-12-09 12:16:01
+[2025-12-09 12:16:01] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-09 12:16:01] === Cron end ===
+[2025-12-09 12:17:01] === Cron start ===
+[2025-12-09 12:17:01] Current PHP time: 2025-12-09 12:17:01
+[2025-12-09 12:18:01] === Cron start ===
+[2025-12-09 12:18:01] Current PHP time: 2025-12-09 12:18:01
+[2025-12-09 12:18:12] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #15
+[2025-12-09 12:18:12] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-09 12:18:12] === Cron end ===
+[2025-12-11 09:09:28] === Cron start ===
+[2025-12-11 09:09:28] Current PHP time: 2025-12-11 09:09:28
+[2025-12-11 09:09:28] Cron selesai. Jumlah plan yang diproses: 0
+[2025-12-11 09:09:28] === Cron end ===
+[2025-12-11 09:10:01] === Cron start ===
+[2025-12-11 09:10:01] Current PHP time: 2025-12-11 09:10:01
+[2025-12-11 09:10:04] SUCCESS kirim email ke mealifyhealthyfood@gmail.com untuk plan #1
+[2025-12-11 09:10:04] Cron selesai. Jumlah plan yang diproses: 1
+[2025-12-11 09:10:04] === Cron end ===

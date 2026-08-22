@@ -1,0 +1,15 @@
+# Environment variables (Sangat penting agar password/API key tidak ter-upload ke publik)
+.env
+
+# Composer dependencies
+/vendor/
+
+# Cache & Temporary files
+/cache/
+*.log
+
+# OS & Editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

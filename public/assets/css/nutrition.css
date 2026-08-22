@@ -1,0 +1,495 @@
+/* ==============================================
+   NUTRITION.CSS - Modern Green Design
+   ============================================== */
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    min-height: 100vh;
+}
+
+/* Main Wrapper */
+.main-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==============================================
+   HEADER STYLES
+   ============================================== */
+.header {
+    background: white;
+    padding: 20px 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #10b981;
+    letter-spacing: 1px;
+}
+
+.header-center {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 30px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 25px;
+    font-size: 15px;
+    background: #f7fafc;
+    color: #718096;
+    text-align: center;
+    font-weight: 600;
+}
+
+.search-box--disabled input {
+    cursor: not-allowed;
+}
+
+.header-right .back-dashboard {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+    display: inline-block;
+}
+
+.header-right .back-dashboard:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.6);
+}
+
+/* ==============================================
+   NUTRITION PAGE LAYOUT
+   ============================================== */
+.nutri-page {
+    flex: 1;
+    padding: 30px 20px 0;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.nutri-main {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+}
+
+/* ==============================================
+   TITLE & SUBTITLE
+   ============================================== */
+.nutri-title {
+    text-align: center;
+    font-size: 36px;
+    color: #2d3748;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.nutri-subtitle {
+    text-align: center;
+    color: #718096;
+    margin-bottom: 35px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.nutri-example {
+    color: #10b981;
+    font-weight: 600;
+}
+
+/* ==============================================
+   ERROR MESSAGES
+   ============================================== */
+.nutri-errors {
+    background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+    border: 2px solid #ef4444;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.nutri-errors p {
+    color: #991b1b;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.nutri-errors p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==============================================
+   FORM LAYOUT (LEFT-RIGHT)
+   ============================================== */
+.nutri-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.nutri-page--has-result .nutri-layout {
+    grid-template-columns: 1.5fr 1fr;
+}
+
+/* LEFT SECTION - Textarea & Buttons */
+.nutri-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.nutri-textarea-wrapper {
+    background: linear-gradient(135deg, #f6f8fb 0%, #e9ecef 100%);
+    border: 3px solid #10b981;
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.nutri-textarea-wrapper:focus-within {
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+    border-color: #059669;
+}
+
+.nutri-textarea {
+    width: 100%;
+    min-height: 180px;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    color: #2d3748;
+    resize: vertical;
+    font-family: 'Courier New', monospace;
+    line-height: 1.8;
+}
+
+.nutri-textarea:focus {
+    outline: none;
+}
+
+.nutri-textarea::placeholder {
+    color: #a0aec0;
+}
+
+/* Action Buttons */
+.nutri-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.nutri-btn {
+    padding: 15px 50px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nutri-btn--primary {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.nutri-btn--primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+}
+
+.nutri-btn--secondary {
+    background: white;
+    color: #718096;
+    border: 2px solid #e2e8f0;
+}
+
+.nutri-btn--secondary:hover {
+    background: #f7fafc;
+    border-color: #cbd5e0;
+    transform: translateY(-2px);
+}
+
+/* ==============================================
+   RIGHT SECTION - Info Box
+   ============================================== */
+.nutri-right {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+}
+
+.nutri-info-title {
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    opacity: 0.95;
+}
+
+.nutri-info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nutri-info-item .label {
+    opacity: 0.9;
+    font-size: 15px;
+}
+
+.nutri-info-item .value {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.nutri-info-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.3);
+    margin: 25px 0;
+}
+
+.nutri-info-subtitle {
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    opacity: 0.95;
+}
+
+.nutri-macro-list {
+    list-style: none;
+}
+
+.nutri-macro-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nutri-macro-list li:last-child {
+    border-bottom: none;
+}
+
+.nutri-macro-list li span:first-child {
+    opacity: 0.9;
+}
+
+.nutri-macro-list li span:last-child {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+/* ==============================================
+   TABLE SECTION
+   ============================================== */
+.nutri-table-wrap {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+.nutri-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.nutri-table thead {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+}
+
+.nutri-table th {
+    padding: 18px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nutri-table th:first-child {
+    border-radius: 15px 0 0 0;
+}
+
+.nutri-table th:last-child {
+    border-radius: 0 15px 0 0;
+}
+
+.nutri-table td {
+    padding: 18px;
+    text-align: center;
+    color: #2d3748;
+    font-size: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    background: white;
+}
+
+.nutri-table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.nutri-table tbody tr:hover {
+    background: #d1fae5 !important;
+    transform: scale(1.01);
+}
+
+.nutri-table tbody tr:hover td {
+    background: transparent;
+}
+
+.nutri-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.nutri-table tbody tr:last-child td:first-child {
+    border-radius: 0 0 0 15px;
+}
+
+.nutri-table tbody tr:last-child td:last-child {
+    border-radius: 0 0 15px 0;
+}
+
+/* ==============================================
+   DECORATIVE WAVE (HIDDEN)
+   ============================================== */
+.nutri-wave {
+    display: none;
+}
+
+/* ==============================================
+   FOOTER
+   ============================================== */
+.footer {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    text-align: center;
+    color: #718096;
+    font-size: 14px;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ==============================================
+   RESPONSIVE DESIGN
+   ============================================== */
+@media (max-width: 1024px) {
+    .nutri-page--has-result .nutri-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-center {
+        width: 100%;
+        margin: 0;
+    }
+
+    .nutri-main {
+        padding: 25px;
+    }
+
+    .nutri-title {
+        font-size: 28px;
+    }
+
+    .nutri-actions {
+        flex-direction: column;
+    }
+
+    .nutri-btn {
+        width: 100%;
+    }
+
+    .nutri-table-wrap {
+        padding: 15px;
+    }
+
+    .nutri-table th,
+    .nutri-table td {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand {
+        font-size: 22px;
+    }
+
+    .nutri-title {
+        font-size: 24px;
+    }
+
+    .nutri-subtitle {
+        font-size: 14px;
+    }
+
+    .nutri-textarea-wrapper {
+        padding: 20px;
+    }
+
+    .nutri-right {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,582 @@
+/* ==============================================
+   DASHBOARD.CSS - Modern Green Design
+   ============================================== */
+
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-wrapper {
+    flex: 1;
+}
+
+/* ==============================================
+   HEADER STYLES
+   ============================================== */
+.header {
+    background: white;
+    border-bottom: 2px solid #10b981;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 20px rgba(16, 185, 129, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #10b981;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+}
+
+.brand {
+    font-size: 26px;
+    font-weight: bold;
+    color: #10b981;
+    letter-spacing: 1px;
+}
+
+.header-center {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    max-width: 600px;
+    margin: 0 30px;
+}
+
+.search-box {
+    flex: 1;
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 2px solid #10b981;
+    transition: all 0.3s ease;
+}
+
+.search-box:focus-within {
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    border-color: #059669;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+    color: #2d3748;
+}
+
+.search-box input::placeholder {
+    color: #10b981;
+    opacity: 0.7;
+}
+
+.filter-btn {
+    border: none;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 8px 10px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+}
+
+.header-right .menu-btn {
+    border: none;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    font-size: 24px;
+    padding: 10px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.header-right .menu-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+}
+
+/* ==============================================
+   SIDEBAR STYLES
+   ============================================== */
+.sidebar {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 350px;
+    height: 100%;
+    background: white;
+    border-left: 3px solid #10b981;
+    padding: 30px;
+    transition: 0.3s ease;
+    transform: translateX(100%);
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.2);
+    z-index: 200;
+    overflow-y: auto;
+}
+
+.sidebar.show {
+    transform: translateX(0);
+}
+
+.close-btn {
+    border: none;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    float: right;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+.close-btn:hover {
+    transform: rotate(90deg) scale(1.1);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.5);
+}
+
+.sidebar h2 {
+    margin-top: 60px;
+    margin-bottom: 25px;
+    color: #10b981;
+    font-size: 24px;
+    font-weight: bold;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #10b981;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 15px;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+    border-radius: 12px;
+    text-decoration: none;
+    color: #059669;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.sidebar ul li a:hover {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    transform: translateX(-5px);
+    border-color: #059669;
+    box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+}
+
+/* ==============================================
+   FILTER PANEL STYLES
+   ============================================== */
+.filter-panel {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 350px;
+    height: 100%;
+    background: white;
+    border-left: 3px solid #10b981;
+    padding: 30px;
+    transition: 0.3s ease;
+    z-index: 200;
+    transform: translateX(100%);
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.2);
+    overflow-y: auto;
+}
+
+.filter-panel.show {
+    transform: translateX(0);
+}
+
+.filter-close {
+    border: none;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+    font-size: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    float: right;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+.filter-close:hover {
+    transform: rotate(90deg) scale(1.1);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.5);
+}
+
+.filter-panel h2 {
+    margin-top: 60px;
+    margin-bottom: 25px;
+    color: #10b981;
+    font-size: 24px;
+    font-weight: bold;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #10b981;
+}
+
+.filter-panel label {
+    display: block;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.filter-row {
+    display: flex;
+    gap: 10px;
+}
+
+.filter-panel input,
+.filter-panel select {
+    width: 100%;
+    padding: 12px 18px;
+    margin: 8px 0;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 14px;
+    color: #2d3748;
+    background: #f7fafc;
+    transition: all 0.3s ease;
+}
+
+.filter-panel input:focus,
+.filter-panel select:focus {
+    outline: none;
+    border-color: #10b981;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.filter-panel select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2310b981' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px;
+}
+
+.apply-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 25px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+.apply-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+}
+
+/* ==============================================
+   BANNER STYLES
+   ============================================== */
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.banner img {
+    width: 50%;
+    max-width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(16, 185, 129, 0.3);
+    border: 4px solid white;
+    transition: all 0.3s ease;
+}
+
+.banner img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 60px rgba(16, 185, 129, 0.4);
+}
+
+/* ==============================================
+   MENU FITUR STYLES
+   ============================================== */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.menu-box {
+    background: white;
+    border-radius: 20px;
+    padding: 30px 40px;
+    text-align: center;
+    border: 3px solid #10b981;
+    width: 180px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: #2d3748;
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.menu-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    transition: 0.5s ease;
+    z-index: 0;
+}
+
+.menu-box:hover::before {
+    left: 0;
+}
+
+.menu-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(16, 185, 129, 0.4);
+    color: white;
+    border-color: #059669;
+}
+
+.menu-box .icon,
+.menu-box span {
+    position: relative;
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.menu-box span {
+    font-weight: 600;
+    font-size: 15px;
+    display: block;
+}
+
+/* ==============================================
+   RESULTS SECTION (RECIPES GRID)
+   ============================================== */
+.results {
+    width: 90%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 2px solid #e2e8f0;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(16, 185, 129, 0.3);
+    border-color: #10b981;
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #2d3748;
+    line-height: 1.4;
+}
+
+.card-cal,
+.card-ing,
+.card-src {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #718096;
+}
+
+.card-cal {
+    color: #10b981;
+    font-weight: 600;
+}
+
+/* ==============================================
+   FOOTER STYLES
+   ============================================== */
+.footer {
+    text-align: center;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 25px;
+    font-size: 15px;
+    font-weight: 500;
+    box-shadow: 0 -5px 20px rgba(16, 185, 129, 0.3);
+}
+
+/* ==============================================
+   RESPONSIVE DESIGN
+   ============================================== */
+@media (max-width: 1200px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .sidebar,
+    .filter-panel {
+        width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+    
+    .header-center {
+        width: 100%;
+        margin: 0;
+        max-width: 100%;
+    }
+    
+    .banner img {
+        width: 90%;
+    }
+    
+    .menu-container {
+        gap: 15px;
+    }
+    
+    .menu-box {
+        width: 140px;
+        padding: 25px 30px;
+    }
+    
+    .icon {
+        font-size: 36px;
+    }
+    
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+    
+    .sidebar,
+    .filter-panel {
+        width: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .brand {
+        font-size: 22px;
+    }
+    
+    .banner img {
+        width: 100%;
+    }
+    
+    .menu-box {
+        width: 120px;
+        padding: 20px 25px;
+    }
+    
+    .menu-box span {
+        font-size: 13px;
+    }
+}
